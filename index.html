@@ -7,99 +7,96 @@
 <meta name="description" content="The studio platform built for Bangladeshi wedding photographers: multi-event bookings, bKash invoicing, client gallery storage and digital invitations — in one elegant dashboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --ink:#1c1410;--muted:#7a6a5c;--gold:#c08a2d;--gold2:#e6c47a;--goldsoft:#f6e8c8;
-  --cream:#fbf6ec;--paper:#fffdf9;--wine:#5c1a26;--wine2:#3d1019;--green:#1e6b4f;--line:#eadfc9;
-  --shadow:0 24px 60px rgba(61,16,25,.14);--shadow-sm:0 10px 30px rgba(61,16,25,.08);
+  --ink:#111111;--muted:#6f6f68;--gold:#0b4ed6;--gold2:#46cbe7;--goldsoft:#e8f0fe;
+  --cream:#f3f1ea;--paper:#f8f7f1;--wine:#111111;--wine2:#0b0c0f;--green:#1e6b4f;--line:#e3e1d8;
+  --shadow:0 24px 60px rgba(10,12,20,.16);--shadow-sm:0 10px 30px rgba(10,12,20,.07);
 }
 html{scroll-behavior:smooth}
 body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.15;font-weight:600}
+h1,h2,h3{font-family:'Inter',system-ui,sans-serif;line-height:1.08;font-weight:650;letter-spacing:-.03em} .serif{font-family:'Playfair Display',Georgia,serif;font-style:italic} h1 em,h2 em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;color:var(--gold);letter-spacing:-.01em}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 ::selection{background:var(--gold2)}
 /* nav */
-nav{position:sticky;top:0;z-index:60;background:rgba(255,253,249,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(234,223,201,.8)}
-.navin{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;max-width:1180px;margin:0 auto}
-.logo{font-family:'Fraunces',serif;font-weight:700;font-size:28px;letter-spacing:-.02em;color:var(--wine)}
-.logo span{background:linear-gradient(120deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:sticky;top:14px;z-index:60;margin:14px auto 0;max-width:1180px;width:calc(100% - 28px);background:rgba(248,247,241,.88);backdrop-filter:blur(16px);border:1px solid rgba(227,225,216,.9);border-radius:999px;box-shadow:0 12px 34px rgba(10,12,20,.12)}
+.navin{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 24px}
+.logo{font-family:'Inter',sans-serif;font-weight:800;font-size:25px;letter-spacing:-.04em;color:#111;display:flex;align-items:center;gap:9px}.logo::before{content:'';width:26px;height:26px;border-radius:50%;background:conic-gradient(from 40deg,#0b4ed6,#46cbe7,#0b4ed6);box-shadow:inset 0 0 0 5px #f8f7f1}
+.logo span{color:var(--gold)}
 .navlinks{display:flex;gap:30px;font-weight:600;font-size:15px;color:#4a3a2e}
 .navlinks a{position:relative;padding:4px 0}
 .navlinks a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .25s}
 .navlinks a:hover::after{width:100%}
 @media(max-width:760px){.navlinks{display:none}}
-.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#d3a24a,var(--gold) 55%,#9a6d1e);color:#fff;font-weight:700;padding:15px 30px;border-radius:999px;box-shadow:0 14px 30px rgba(192,138,45,.35),inset 0 1px 0 rgba(255,255,255,.4);border:none;cursor:pointer;font-family:inherit;font-size:16px;min-height:52px;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 20px 38px rgba(192,138,45,.42)}
-.btn.ghost{background:rgba(255,255,255,.75);color:var(--wine);border:1.5px solid var(--gold2);box-shadow:none}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#111;color:#fff;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:16px 32px;border-radius:999px;border:1.5px solid #111;cursor:pointer;font-family:inherit;font-size:13.5px;min-height:52px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#0b4ed6;border-color:#0b4ed6}
+.btn.ghost{background:transparent;color:#111;border:1.5px solid #cfccc0;box-shadow:none}.hero .btn{background:#fff;color:#111;border-color:#fff}.hero .btn:hover{background:#0b4ed6;color:#fff}.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
 .btn.small{padding:11px 24px;min-height:46px;font-size:15px}
 /* hero */
-.hero{position:relative;padding:84px 0 70px;background:
-  radial-gradient(1000px 540px at 88% -12%,rgba(230,196,122,.55),transparent 60%),
-  radial-gradient(760px 460px at -12% 24%,rgba(92,26,38,.16),transparent 60%),
-  linear-gradient(180deg,#fdf8ee,var(--cream) 55%,var(--paper))}
-.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(192,138,45,.14) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,black,transparent 70%);pointer-events:none}
-.heroGrid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
-@media(max-width:920px){.heroGrid{grid-template-columns:1fr}}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.85);border:1px solid var(--gold2);color:var(--wine);font-weight:700;padding:8px 18px;border-radius:999px;font-size:13.5px;letter-spacing:.02em;box-shadow:var(--shadow-sm);margin-bottom:24px}
+.hero{position:relative;margin-top:-76px;padding:150px 0 76px;color:#fff;background:radial-gradient(900px 520px at 50% 18%,#1a212c,#0e0e11 58%,#090a0d)}
+.hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,black,transparent 75%);pointer-events:none}
+.heroGrid{position:relative;display:grid;grid-template-columns:1fr;gap:54px;justify-items:center;text-align:center}
+
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:#d7dae0;font-weight:700;padding:8px 18px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:26px}
 .badge i{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block}
-.hero h1{font-size:clamp(40px,6.2vw,68px);letter-spacing:-.02em}
-.hero h1 em{font-style:italic;background:linear-gradient(120deg,var(--wine),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(17px,2.3vw,20px);color:var(--muted);max-width:600px;margin:24px 0 34px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:22px;margin-top:46px;padding-top:30px;border-top:1px solid var(--line)}
-.trust b{font-family:'Fraunces',serif;font-size:25px;color:var(--wine);display:block;line-height:1.2}
-.trust span{color:var(--muted);font-size:13.5px;font-weight:600}
+.hero h1{font-size:clamp(44px,7vw,84px);max-width:980px;margin:0 auto}
+.hero h1 em{color:#4d86ff}
+.lead{font-size:clamp(17px,2.3vw,20px);color:#a8abb0;max-width:760px;margin:26px auto 36px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:22px;margin:52px auto 0;padding-top:30px;border-top:1px solid rgba(255,255,255,.14);max-width:900px;text-align:left}
+.trust b{font-size:23px;color:#fff;display:block;line-height:1.2;letter-spacing:-.02em}
+.trust span{color:#a8abb0;font-size:13.5px;font-weight:600}
 /* hero dashboard */
-.dash{background:linear-gradient(165deg,#2a1a12,#1a110c 60%);border:1px solid rgba(230,196,122,.35);border-radius:26px;padding:20px;box-shadow:var(--shadow);color:#f7ecd8;position:relative}
-.dash::after{content:"";position:absolute;inset:-1px;border-radius:26px;padding:1px;background:linear-gradient(160deg,rgba(230,196,122,.7),transparent 40%,transparent 70%,rgba(230,196,122,.4));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.dash{background:linear-gradient(165deg,#171c23,#0e1116 60%);border:1px solid rgba(255,255,255,.16);border-radius:28px;padding:22px;box-shadow:0 40px 90px rgba(0,0,0,.5);color:#eef1f6;position:relative;width:min(920px,100%);text-align:left}
+.dash::after{content:"";position:absolute;inset:-1px;border-radius:26px;padding:1px;background:linear-gradient(160deg,rgba(70,203,231,.7),transparent 40%,transparent 70%,rgba(11,78,214,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .dashbar{display:flex;gap:8px;align-items:center;margin-bottom:18px}
 .dot{width:12px;height:12px;border-radius:50%}
 .dashbar b{margin-left:8px;font-size:14.5px;letter-spacing:.01em}
 .tabs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:16px}
 .tab{background:rgba(255,255,255,.07);color:#f7ecd8;border:1px solid rgba(255,255,255,.18);padding:10px 17px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:700;font-size:14px;min-height:44px;transition:all .2s}
 .tab:hover{border-color:var(--gold2)}
-.tab.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241708;border-color:transparent}
+.tab.on{background:#fff;color:#111;border-color:#fff}
 .panel{display:none;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:10px 22px;min-height:252px}
 .panel.on{display:block;animation:fade .35s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.09);flex-wrap:wrap;font-size:15px}
 .row:last-child{border:none}
-.pill{background:rgba(230,196,122,.16);color:var(--gold2);padding:4px 13px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.pill{background:rgba(70,203,231,.16);color:#7fd8f2;padding:4px 13px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
 .pill.g{background:rgba(46,160,110,.18);color:#86e3b6}
 .bar{height:9px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:6px 0 14px}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:99px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#0b4ed6,#46cbe7);border-radius:99px}
 .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:12px 0}
 .ph{aspect-ratio:4/5;border-radius:14px;display:flex;align-items:flex-end;padding:10px;color:#fff;font-weight:700;font-size:12.5px;box-shadow:inset 0 -30px 40px rgba(0,0,0,.35)}
 .ph1{background:linear-gradient(160deg,#c96a4a,#6d1f2c)}.ph2{background:linear-gradient(160deg,#e0aa4e,#8a5a12)}
 .ph3{background:linear-gradient(160deg,#2c8a66,#0f3d2c)}.ph4{background:linear-gradient(160deg,#9668ad,#3d2350)}
-.note{font-size:13px;color:#a08b6d;margin-top:14px}
+.note{font-size:13px;color:#8b8f96;margin-top:16px}.chip{position:absolute;background:#fff;color:#111;border-radius:16px;padding:12px 16px;font-size:13.5px;font-weight:700;box-shadow:0 18px 40px rgba(0,0,0,.35);display:flex;gap:9px;align-items:center;z-index:2}.chip i{width:9px;height:9px;border-radius:50%;background:#2ea06e;flex:none}.chip.c1{top:64px;left:-70px}.chip.c2{bottom:70px;right:-64px}.chip.c3{top:-20px;right:36px}@media(max-width:1120px){.chip{display:none}}
 /* sections */
 section{padding:88px 0}
-.kicker{color:var(--gold);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
-.kicker::before{content:"";width:34px;height:2px;background:var(--gold)}
-h2{font-size:clamp(31px,4.6vw,47px);letter-spacing:-.015em;margin-bottom:16px}
+.kicker{color:#8a8a82;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.kicker::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--gold)}
+h2{font-size:clamp(34px,5vw,56px);margin-bottom:18px}
 .sub{color:var(--muted);max-width:720px;font-size:17.5px;margin-bottom:44px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
-.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
+.card{background:#fff;border:1px solid rgba(227,225,216,.7);border-radius:26px;padding:30px;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.card .ic{width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,var(--goldsoft),#fff);border:1px solid var(--gold2);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px}
+.card .ic{width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,#e8f0fe,#fff);border:1px solid #cfdefa;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px}
 .card h3{font-size:21px;margin-bottom:9px}
 .card p{color:var(--muted);font-size:15.5px}
 /* pain */
-.pain{background:linear-gradient(150deg,var(--wine),var(--wine2));color:#ffeeda;position:relative;overflow:hidden}
-.pain::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 90% 0%,rgba(230,196,122,.28),transparent 60%)}
+.pain{background:radial-gradient(800px 420px at 85% 0%,#1a212c,#0b0c0f 60%);color:#ffeeda;position:relative;overflow:hidden}
+.pain::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:26px 26px}
 .pain .wrap{position:relative}
-.pain h2{color:#fff}.pain .sub{color:#eecdb4}
+.pain h2{color:#fff}.pain .sub{color:#a8abb0}
 .pain .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);backdrop-filter:blur(6px)}
-.pain .card h3{color:#fff}.pain .card p{color:#f0dcc6}
-.pain .card .ic{background:rgba(230,196,122,.16);border-color:rgba(230,196,122,.4)}
+.pain .card h3{color:#fff}.pain .card p{color:#c6c9cf}
+.pain .card .ic{background:rgba(70,203,231,.14);border-color:rgba(70,203,231,.35)}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;counter-reset:s}
 .step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow-sm)}
-.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#fff;font-family:'Fraunces',serif;font-weight:700;font-size:20px;margin-bottom:18px;box-shadow:0 10px 22px rgba(192,138,45,.4)}
+.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#111;color:#fff;font-weight:800;font-size:18px;margin-bottom:18px}
 .step h3{font-size:20px;margin-bottom:8px}
 .step p{color:var(--muted);font-size:15.5px}
 /* pricing */
@@ -107,8 +104,8 @@ h2{font-size:clamp(31px,4.6vw,47px);letter-spacing:-.015em;margin-bottom:16px}
 .price{position:relative;display:flex;flex-direction:column}
 .price.pop{border:2px solid var(--gold);box-shadow:var(--shadow)}
 @media(min-width:920px){.price.pop{transform:translateY(-12px)}.price.pop:hover{transform:translateY(-16px)}}
-.popTag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold2),var(--gold));color:#fff;font-weight:800;padding:5px 18px;border-radius:999px;font-size:12.5px;letter-spacing:.04em;white-space:nowrap;box-shadow:0 10px 22px rgba(192,138,45,.4)}
-.amt{font-family:'Fraunces',serif;font-size:44px;font-weight:700;color:var(--wine);line-height:1.1}
+.popTag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#0b4ed6;color:#fff;font-weight:800;padding:5px 18px;border-radius:999px;font-size:12.5px;letter-spacing:.04em;white-space:nowrap;box-shadow:0 10px 22px rgba(11,78,214,.35)}
+.amt{font-size:44px;font-weight:750;letter-spacing:-.03em;color:#111;line-height:1.1}
 .amt small{font-family:'Inter',sans-serif;font-size:14.5px;color:var(--muted);font-weight:600}
 .price ul{list-style:none;margin:20px 0 26px;color:var(--muted);flex:1}
 .price li{padding:7px 0 7px 28px;position:relative;font-size:15.5px}
@@ -117,7 +114,7 @@ h2{font-size:clamp(31px,4.6vw,47px);letter-spacing:-.015em;margin-bottom:16px}
 .tblwrap{overflow-x:auto;border-radius:22px;box-shadow:var(--shadow-sm);border:1px solid var(--line)}
 table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
 th,td{padding:17px 20px;text-align:left;border-bottom:1px solid var(--line);font-size:15.5px}
-th{background:var(--cream);font-family:'Fraunces',serif;font-size:17px;color:var(--wine)}
+th{background:var(--cream);font-size:16px;color:#111}
 tr:last-child td{border:none}
 td.y{color:var(--green);font-weight:700}td.n{color:#b3a189}
 /* faq */
@@ -127,13 +124,13 @@ td.y{color:var(--green);font-weight:700}td.n{color:#b3a189}
 .faq details[open] summary::after{content:"–"}
 .faq p{color:var(--muted);margin-top:12px}
 /* final */
-.final{background:radial-gradient(700px 380px at 50% -20%,rgba(230,196,122,.4),transparent 60%),linear-gradient(150deg,var(--wine),var(--wine2));color:#ffeeda;text-align:center;border-radius:32px;padding:64px 26px;box-shadow:var(--shadow)}
+.final{background:radial-gradient(700px 380px at 50% -20%,#1d2735,transparent 60%),linear-gradient(150deg,#11141a,#090a0d);color:#fff;text-align:center;border-radius:32px;padding:64px 26px;box-shadow:var(--shadow)}
 .final h2{color:#fff}
-.final>p{color:#eecdb4;max-width:640px;margin:0 auto;font-size:17.5px}
+.final>p{color:#a8abb0;max-width:640px;margin:0 auto;font-size:17.5px}
 form.lead{max-width:520px;margin:34px auto 0;text-align:left;display:grid;gap:13px}
 form.lead input,form.lead select{width:100%;padding:15px 18px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.96);font-family:inherit;font-size:16px;min-height:52px;color:var(--ink)}
 form.lead input:focus,form.lead select:focus{outline:2px solid var(--gold2)}
-#leadOut{color:#ffe9bd;font-size:15px;word-break:break-word}
+#leadOut{color:#bcd4ff;font-size:15px;word-break:break-word}
 footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid var(--line)}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
@@ -150,7 +147,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 <header class="hero"><div class="wrap"><div class="heroGrid">
   <div>
     <span class="badge"><i></i> Built for Bangladeshi wedding photographers</span>
-    <h1>Bookings, invoices, client galleries &amp; invitations — <em>beautifully in one place.</em></h1>
+    <h1>Your whole studio, <em>beautifully</em> run.</h1>
     <p class="lead">Stop running your studio across WhatsApp threads, notebooks and scattered Drive links. Biyelyra brings every client — from Holud to Reception — into one elegant dashboard: bookings, payments, photo &amp; video delivery, and digital invitations.</p>
     <div class="cta"><a class="btn" href="#join">Start with the free plan</a><a class="btn ghost" href="#demo">See the demo ↓</a></div>
     <div class="trust">
@@ -161,7 +158,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
     </div>
   </div>
   <div class="dash" id="demo">
-    <div class="dashbar"><span class="dot" style="background:#e05a4e"></span><span class="dot" style="background:#e8bc5a"></span><span class="dot" style="background:#4caf7d"></span><b>Biyelyra Dashboard — Demo Studio</b></div>
+    <div class="chip c1"><i></i>bKash payment — ৳40,000 received</div><div class="chip c2"><i style="background:#0b4ed6"></i>Photo selection — 286 of 300 picked</div><div class="chip c3"><i style="background:#c08a2d"></i>Contract signed ✓</div><div class="dashbar"><span class="dot" style="background:#e05a4e"></span><span class="dot" style="background:#e8bc5a"></span><span class="dot" style="background:#4caf7d"></span><b>Biyelyra Dashboard — Demo Studio</b></div>
     <div class="tabs">
       <button class="tab on" data-p="p1">📅 Bookings</button>
       <button class="tab" data-p="p2">🧾 Payments</button>
@@ -188,7 +185,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
         <div class="ph ph1">❤️ 142 selected</div><div class="ph ph2">Holud</div>
         <div class="ph ph3">Wedding</div><div class="ph ph4">Reception</div>
       </div>
-      <p style="color:#d8c6a8;font-size:14.5px">Your client opens one link and hearts their favourite photos — the selection list is ready for you.</p>
+      <p style="color:#a8abb0;font-size:14.5px">Your client opens one link and hearts their favourite photos — the selection list is ready for you.</p>
     </div>
     <div class="panel" id="p4">
       <div class="row"><span><b>Arif &amp; Nusrat</b> — Atithi invitation</span><span class="pill g">Live</span></div>
@@ -203,7 +200,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section class="pain"><div class="wrap reveal">
   <div class="kicker">Sound familiar?</div>
-  <h2>The everyday chaos of running a studio</h2>
+  <h2>The chaos behind <em>every</em> studio.</h2>
   <p class="sub">You're not alone — most photographers juggle the same four headaches every single week.</p>
   <div class="grid">
     <div class="card"><div class="ic">📱</div><h3>Enquiries get lost</h3><p>Facebook, Instagram, WhatsApp — who asked for which date, whose reply is still pending? Nobody knows.</p></div>
@@ -215,7 +212,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section id="features"><div class="wrap reveal">
   <div class="kicker">Features</div>
-  <h2>One dashboard. Your whole studio.</h2>
+  <h2>Every tool. <em>One studio.</em></h2>
   <p class="sub">Foreign software has no bKash and costs a fortune. Biyelyra is designed around how Bangladeshi weddings actually work.</p>
   <div class="grid">
     <div class="card"><div class="ic">📅</div><h3>Multi-event bookings</h3><p>Holud, Akd, Wedding, Reception — every event under one client, on one calendar with dates and venues.</p></div>
@@ -231,7 +228,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section id="everything"><div class="wrap reveal">
   <div class="kicker">Everything included</div>
-  <h2>Everything your studio needs — in one website</h2>
+  <h2>Everything, <em>in one place.</em></h2>
   <p class="sub">No separate CRM, no separate Drive, no separate invitation tool, no separate portfolio site. One login covers the full journey, from first enquiry to final delivery.</p>
   <div class="grid">
     <div class="card"><div class="ic">📥</div><h3>Leads &amp; bookings</h3><p>Facebook, Instagram and WhatsApp enquiries in one list · multi-event calendar (Holud, Akd, Wedding, Reception) · date, venue and team assignment · WhatsApp quotation &amp; reminders</p></div>
@@ -239,7 +236,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
     <div class="card"><div class="ic">☁️</div><h3>Delivery</h3><p>Gallery storage included (100GB–2TB) · client photo selection · watermarked video proofing with timeline comments · download unlock after final payment · AI face search for guests</p></div>
     <div class="card"><div class="ic">💌</div><h3>Growth</h3><p>Atithi digital invitations with per-guest links, seat control and RSVP · invitation commissions · portfolio website with booking form · digital contracts signed on the phone</p></div>
   </div>
-  <h3 class="serif" style="font-size:28px;margin:52px 0 20px;color:var(--wine)">Rolling out in phases</h3>
+  <h3 class="serif" style="font-size:30px;margin:52px 0 20px">Rolling out in phases</h3>
   <div class="steps">
     <div class="step"><h3>Phase 1 — Launch</h3><p>Bookings &amp; calendar, quotations &amp; invoices with bKash tracking, leads list, and gallery storage with plan limits. Free plan included.</p></div>
     <div class="step"><h3>Phase 2 — Delivery</h3><p>Client photo selection, video proofing with payment unlock, digital contracts, and Atithi invitation + RSVP integration.</p></div>
@@ -249,7 +246,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section id="atithi" class="alt"><div class="wrap reveal">
   <div class="kicker">Extra income</div>
-  <h2>Sell invitations to your clients. Keep the commission.</h2>
+  <h2>Invitations that <em>pay you</em> back.</h2>
   <p class="sub">Biyelyra comes with Atithi digital invitations built in — a personal link for every guest, host-controlled events and seats, and RSVPs collected in one place.</p>
   <div class="steps">
     <div class="step"><h3>Show the demo</h3><p>Share an invitation demo link with your client at booking time.</p></div>
@@ -260,7 +257,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section id="pricing"><div class="wrap reveal">
   <div class="kicker">Pricing</div>
-  <h2>A plan for every studio, solo to team</h2>
+  <h2>Simple pricing, <em>honest</em> value.</h2>
   <p class="sub">Two months free on yearly billing. Start on the free plan — no card required.</p>
   <div class="grid">
     <div class="card price"><h3>Free</h3><div class="amt">৳0</div><ul><li>5 bookings</li><li>10GB gallery storage</li><li>Client list</li><li>Quotations</li></ul><a class="btn ghost" href="#join">Start free</a></div>
@@ -272,7 +269,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section class="alt"><div class="wrap reveal">
   <div class="kicker">Comparison</div>
-  <h2>How Biyelyra compares</h2>
+  <h2>Why studios <em>switch.</em></h2>
   <p class="sub">Against what's available to Bangladeshi studios today.</p>
   <div class="tblwrap"><table>
     <tr><th>What you get</th><th>Biyelyra</th><th>Other BD CRM</th><th>Foreign CRM</th></tr>
@@ -286,7 +283,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section id="faq" class="faq"><div class="wrap reveal">
   <div class="kicker">FAQ</div>
-  <h2>Questions, answered</h2>
+  <h2>Questions, <em>answered.</em></h2>
   <details><summary>I manage fine with a notebook and WhatsApp. Do I really need this?</summary><p>Not necessarily — until you cross four or five bookings a month and enquiries, payments and deliveries start slipping. Try the free plan with five bookings; if it doesn't help, walk away.</p></details>
   <details><summary>Do you really provide the gallery storage?</summary><p>Yes. Depending on your plan, 100GB to 2TB of storage lives inside Biyelyra — no separate Drive to buy or links to manage. A fair-use policy keeps things sustainable for everyone.</p></details>
   <details><summary>Does my client need to download an app?</summary><p>No. Clients receive one link — gallery viewing, photo selection and RSVPs all happen in their browser.</p></details>
@@ -296,7 +293,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 
 <section id="join"><div class="wrap reveal">
   <div class="final">
-    <h2>Try it free, first</h2>
+    <h2>More time behind the camera. <em>Less</em> behind a spreadsheet.</h2>
     <p>We're onboarding our first group of photographers now. Leave your studio name and number — we'll reach out, set up your free account and walk you through a personal demo.</p>
     <form class="lead" id="leadForm">
       <input id="fName" placeholder="Your name / studio name" required>
@@ -309,7 +306,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14.5px;border-top:1px solid v
 </div></section>
 
 <footer><div class="wrap">
-  <span class="serif" style="font-size:19px;color:var(--wine);font-weight:700">Biyelyra</span> — bookings, galleries and invitations in one place.
+  <span class="serif" style="font-size:19px;color:#111;font-weight:800">Biyelyra</span> — bookings, galleries and invitations in one place.
   <span class="note">(Demo website — name and pricing are not final and will be confirmed before launch.)</span>
 </div></footer>
 
