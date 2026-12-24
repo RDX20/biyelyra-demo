@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biyelyra — Photographer der jonno Booking, Drive Gallery ar Invitation ek jaygay</title>
+<meta name="description" content="Bangladeshi wedding photographer der jonno CRM, client gallery storage, invoice ar digital invitation — sob ek website e.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#221a12;--muted:#6f6152;--gold:#c9932b;--gold2:#e8bc5a;--cream:#fff8ec;--paper:#fffdf8;--maroon:#6d1f2c;--green:#1e6b4f;--line:#eadfc8}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Noto Serif Bengali',serif;line-height:1.25}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:'Noto Serif Bengali',serif;font-weight:800;font-size:26px;color:var(--maroon)}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:22px;font-weight:600;font-size:15px}
+.navlinks a:hover{color:var(--gold)}
+@media(max-width:700px){.navlinks{display:none}}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),#a9761c);color:#fff;font-weight:700;padding:14px 28px;border-radius:999px;box-shadow:0 10px 24px rgba(201,147,43,.35);border:none;cursor:pointer;font-family:inherit;font-size:16px;min-height:48px}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--maroon);border:2px solid var(--gold);box-shadow:none}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#f7dfae,transparent),radial-gradient(700px 420px at -10% 20%,#f3d9c8,transparent),var(--cream);padding:72px 0 56px}
+.badge{display:inline-block;background:#fff;border:1px solid var(--gold2);color:var(--maroon);font-weight:700;padding:6px 16px;border-radius:999px;font-size:14px;margin-bottom:20px}
+.hero h1{font-size:clamp(34px,6vw,58px);max-width:820px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:720px;margin:20px 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;color:var(--muted);font-weight:600;font-size:15px}
+.trust b{color:var(--ink);font-size:20px;display:block}
+section{padding:72px 0}
+.kicker{color:var(--gold);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+h2{font-size:clamp(28px,4.5vw,42px);margin-bottom:14px}
+.sub{color:var(--muted);max-width:720px;font-size:17px;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 6px 24px rgba(109,31,44,.06)}
+.card .ic{font-size:32px;margin-bottom:12px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15.5px}
+.pain{background:var(--maroon);color:#ffeeda}
+.pain h2{color:#fff}.pain .sub{color:#f0d5c0}
+.pain .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);color:#fff}
+.pain .card p{color:#f3ddcb}
+/* dashboard mock */
+.dash{background:#1d150e;border-radius:24px;padding:18px;box-shadow:0 30px 60px rgba(34,26,18,.35);color:#f5ead6}
+.dashbar{display:flex;gap:8px;margin-bottom:16px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.tab{background:rgba(255,255,255,.08);color:#f5ead6;border:1px solid rgba(255,255,255,.2);padding:10px 18px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:700;min-height:44px}
+.tab.on{background:var(--gold);color:#221a12;border-color:var(--gold)}
+.panel{display:none;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px;min-height:240px}
+.panel.on{display:block}
+.row{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+.row:last-child{border:none}
+.pill{background:rgba(232,188,90,.18);color:var(--gold2);padding:3px 12px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.pill.g{background:rgba(46,160,110,.2);color:#7fe0b2}
+.bar{height:10px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:8px 0 16px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:99px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}
+.ph{aspect-ratio:4/5;border-radius:14px;display:flex;align-items:flex-end;padding:10px;color:#fff;font-weight:700;font-size:14px}
+.ph1{background:linear-gradient(160deg,#b3543f,#6d1f2c)}.ph2{background:linear-gradient(160deg,#c9932b,#8a5a12)}
+.ph3{background:linear-gradient(160deg,#1e6b4f,#0f3d2c)}.ph4{background:linear-gradient(160deg,#7a4a8c,#3d2350)}
+/* pricing */
+.price{position:relative}
+.price.pop{border:2px solid var(--gold);transform:scale(1.02)}
+.popTag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-weight:700;padding:4px 16px;border-radius:999px;font-size:13px;white-space:nowrap}
+.amt{font-size:38px;font-weight:800;color:var(--maroon)}
+.amt small{font-size:15px;color:var(--muted);font-weight:600}
+.price ul{list-style:none;margin:16px 0 22px;color:var(--muted)}
+.price li{padding:6px 0 6px 26px;position:relative}
+.price li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(109,31,44,.06)}
+th,td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:15.5px}
+th{background:var(--cream);font-family:'Noto Serif Bengali',serif}
+td.y{color:var(--green);font-weight:700}td.n{color:#b0a08a}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;font-size:19px;margin-bottom:14px}
+.step p{color:var(--muted);font-size:15.5px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer;font-size:17px}
+.faq p{color:var(--muted);margin-top:10px}
+.final{background:linear-gradient(135deg,var(--maroon),#43121c);color:#ffeeda;text-align:center;border-radius:28px;padding:56px 24px}
+.final h2{color:#fff}
+.final p{color:#f0d5c0;max-width:640px;margin:0 auto 28px}
+form.lead{max-width:520px;margin:28px auto 0;text-align:left;display:grid;gap:12px}
+form.lead input,form.lead select{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);font-family:inherit;font-size:16px;min-height:48px}
+footer{padding:36px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.note{font-size:13.5px;color:#a08b6d;margin-top:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="navin">
+  <div class="logo">Biye<span>lyra</span></div>
+  <div class="navlinks"><a href="#features">Feature</a><a href="#demo">Demo</a><a href="#pricing">Dam</a><a href="#atithi">Invitation</a><a href="#faq">Proshno</a></div>
+  <a class="btn" href="#join" style="padding:10px 22px">Free te suru</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="badge">🇧🇩 Bangladeshi wedding photographer der jonno banano</span>
+  <h1>Booking, invoice, client gallery ar invitation — <em>sob ek jaygay.</em></h1>
+  <p class="lead">WhatsApp, khata ar alada Drive link diye studio chalano sesh. Biyelyra te Holud theke Reception porjonto prottek client er booking, payment, photo/video delivery ar digital invitation ek dashboard ei paben.</p>
+  <div class="cta"><a class="btn" href="#join">Free plan e suru korun</a><a class="btn ghost" href="#demo">Demo dekhun ↓</a></div>
+  <div class="trust">
+    <div><b>৳499<span style="font-size:14px">/mash theke</span></b>Drive storage soho</div>
+    <div><b>bKash / Nagad</b>advance-balance tracking</div>
+    <div><b>100GB–2TB</b>client gallery storage</div>
+    <div><b>Atithi</b>invitation theke extra income</div>
+  </div>
+</div></header>
+
+<section class="pain"><div class="wrap">
+  <div class="kicker">Chena somossa?</div>
+  <h2>Studio chalate giye ei jhamela gula protidin hoy</h2>
+  <p class="sub">Apni ekla na — beshirbhag photographer ei ek i somossay bhoge.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">📱</div><h3>Enquiry hariye jay</h3><p>Facebook, Instagram, WhatsApp — ke kobe date chaise, kar reply baki, khuje paowa jay na.</p></div>
+    <div class="card"><div class="ic">🧾</div><h3>Payment er hisab golmal</h3><p>Ke advance dise, kar balance baki, kon event er koto — khata ar screenshot e atke thake.</p></div>
+    <div class="card"><div class="ic">🗂️</div><h3>Drive link er jhamela</h3><p>Client ke photo pathate alada Drive, storage full, link hariye jay, selection ashe WhatsApp e ekta ekta kore.</p></div>
+    <div class="card"><div class="ic">💸</div><h3>Delivery atke thake</h3><p>Final payment na asle video atke, asle abar download link pathano — sob manual.</p></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="kicker">Feature</div>
+  <h2>Ek dashboard, puro studio</h2>
+  <p class="sub">Bideshi software e bKash nai, dam o beshi. Biyelyra Bangladesh er wedding culture bujhei banano.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">📅</div><h3>Multi-event booking</h3><p>Holud, Akd, Wedding, Reception — ek client er niche sob event, date ar venue soho calendar e.</p></div>
+    <div class="card"><div class="ic">🧾</div><h3>Quotation &amp; invoice</h3><p>bKash, Nagad, bank — advance ar balance auto tracking. Client ke sundor invoice link pathan.</p></div>
+    <div class="card"><div class="ic">☁️</div><h3>Drive gallery soho</h3><p>Storage amrai dicchi — plan onujayi 100GB theke 2TB. Upload korun, client ke gallery link din, sesh.</p></div>
+    <div class="card"><div class="ic">❤️</div><h3>Photo selection</h3><p>Client gallery theke heart diye pochonder photo bachbe. WhatsApp e number pathanor din sesh.</p></div>
+    <div class="card"><div class="ic">🎬</div><h3>Video proofing</h3><p>Watermark preview, timeline e comment, final payment holei download unlock — automatic.</p></div>
+    <div class="card"><div class="ic">✍️</div><h3>Digital contract</h3><p>Client phone ei angul diye sign korbe. Kagoj, scan, jhamela nai.</p></div>
+    <div class="card"><div class="ic">🔍</div><h3>AI face search</h3><p>Guest selfie dile sudhu tar nijer photo gula pabe. Boro wedding e darun experience.</p></div>
+    <div class="card"><div class="ic">🌐</div><h3>Portfolio website</h3><p>Apnar nijer portfolio site ar booking form — enquiry soja dashboard e dhukbe.</p></div>
+  </div>
+</div></section>
+
+<section id="demo" style="background:var(--cream)"><div class="wrap">
+  <div class="kicker">Live demo</div>
+  <h2>Dashboard ta emon dekhabe</h2>
+  <p class="sub">Tab gula te click kore dekhun — booking, payment, gallery, invitation sob kivabe ek jaygay thake.</p>
+  <div class="dash">
+    <div class="dashbar"><span class="dot" style="background:#e05a4e"></span><span class="dot" style="background:#e8bc5a"></span><span class="dot" style="background:#4caf7d"></span><b style="margin-left:8px">Biyelyra Dashboard — Demo Studio</b></div>
+    <div class="tabs">
+      <button class="tab on" data-p="p1">📅 Booking</button>
+      <button class="tab" data-p="p2">🧾 Payment</button>
+      <button class="tab" data-p="p3">☁️ Gallery</button>
+      <button class="tab" data-p="p4">💌 Invitation</button>
+    </div>
+    <div class="panel on" id="p1">
+      <div class="row"><span><b>Arif &amp; Nusrat</b> — Holud</span><span class="pill">12 Dec · Dhanmondi</span></div>
+      <div class="row"><span><b>Arif &amp; Nusrat</b> — Wedding</span><span class="pill">14 Dec · ICCB</span></div>
+      <div class="row"><span><b>Sajib &amp; Farhana</b> — Akd + Reception</span><span class="pill g">Advance paowa</span></div>
+      <div class="row"><span><b>Notun enquiry</b> — Instagram theke</span><span class="pill">Reply baki</span></div>
+    </div>
+    <div class="panel" id="p2">
+      <div class="row"><span>Arif &amp; Nusrat — Package ৳85,000</span><span class="pill g">Advance ৳30,000 ✓</span></div>
+      <div class="row"><span>Balance baki</span><b>৳55,000</b></div>
+      <div class="bar"><i style="width:35%"></i></div>
+      <div class="row"><span>Sajib &amp; Farhana — Package ৳60,000</span><span class="pill g">Full paid ✓</span></div>
+      <div class="bar"><i style="width:100%"></i></div>
+    </div>
+    <div class="panel" id="p3">
+      <p style="margin-bottom:14px">Storage: <b>68GB / 100GB</b> babohar hoise</p>
+      <div class="bar"><i style="width:68%"></i></div>
+      <div class="photos">
+        <div class="ph ph1">❤️ 142 select</div><div class="ph ph2">Holud</div>
+        <div class="ph ph3">Wedding</div><div class="ph ph4">Reception</div>
+      </div>
+      <p style="margin-top:6px;color:#d8c6a8">Client gallery link paise, heart diye photo bachche — apnar kase list ready.</p>
+    </div>
+    <div class="panel" id="p4">
+      <div class="row"><span><b>Arif &amp; Nusrat</b> — Atithi invitation</span><span class="pill g">Live</span></div>
+      <div class="row"><span>Guest RSVP</span><b>186 / 250 jon confirm</b></div>
+      <div class="bar"><i style="width:74%"></i></div>
+      <div class="row"><span>Apnar commission</span><b>৳450</b></div>
+    </div>
+  </div>
+  <p class="note">* Demo data — asol product e apnar nijer booking, client ar gallery thakbe.</p>
+</div></section>
+
+<section id="atithi"><div class="wrap">
+  <div class="kicker">Extra income</div>
+  <h2>Client ke invitation bikri kore commission khan</h2>
+  <p class="sub">Biyelyra r sathe Atithi digital invitation jora thakbe — prottek guest er jonno alada personal link, ke kon event e koto seat pabe seta host thik kore, RSVP o sekhanei.</p>
+  <div class="steps">
+    <div class="step"><h3>Client ke demo dekhan</h3><p>Booking er somoy i invitation er demo link pathiye din.</p></div>
+    <div class="step"><h3>Client order korbe</h3><p>Standard ৳990 theke Signature ৳2,990+ — design, guest link, RSVP sob ready.</p></div>
+    <div class="step"><h3>Apni commission paben</h3><p>Wholesale dam er upore ja bikri korben, purota apnar. Kono extra kaj nai.</p></div>
+  </div>
+</div></section>
+
+<section id="pricing" style="background:var(--cream)"><div class="wrap">
+  <div class="kicker">Dam</div>
+  <h2>Choto studio theke boro team — sobar jonno plan</h2>
+  <p class="sub">Yearly billing e 2 mash free. Free plan diye age try kore dekhun, card lagbe na.</p>
+  <div class="grid">
+    <div class="card price"><h3>Free</h3><div class="amt">৳0</div><ul><li>5 ta booking</li><li>10GB gallery storage</li><li>Client list</li><li>Quotation</li></ul><a class="btn ghost" href="#join">Free suru</a></div>
+    <div class="card price pop"><span class="popTag">Sobcheye popular</span><h3>Starter</h3><div class="amt">৳499<small>/mash</small></div><ul><li>Unlimited booking</li><li>100GB gallery storage</li><li>Invoice + bKash tracking</li><li>Photo selection</li><li>Atithi commission</li></ul><a class="btn" href="#join">Starter nin</a></div>
+    <div class="card price"><h3>Studio</h3><div class="amt">৳999<small>/mash</small></div><ul><li>Starter er sob</li><li>500GB gallery storage</li><li>Video proofing</li><li>Digital contract</li><li>Team member</li></ul><a class="btn ghost" href="#join">Studio nin</a></div>
+    <div class="card price"><h3>Pro</h3><div class="amt">৳1,999<small>/mash</small></div><ul><li>Studio r sob</li><li>2TB gallery storage</li><li>AI face search</li><li>Portfolio website</li><li>Priority support</li></ul><a class="btn ghost" href="#join">Pro nin</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker">Tulona</div>
+  <h2>Onno software er sathe parthokko</h2>
+  <p class="sub">Bangladesh e ekhon ja ache, tar sathe Biyelyra r tulona.</p>
+  <div style="overflow-x:auto"><table>
+    <tr><th>Subidha</th><th>Biyelyra</th><th>Onno BD CRM</th><th>Bideshi CRM</th></tr>
+    <tr><td>Dam</td><td class="y">৳499/mash theke</td><td>৳700/mash</td><td>$16–29/mash</td></tr>
+    <tr><td>Drive gallery storage soho</td><td class="y">✓ 100GB–2TB</td><td class="n">✗ nijer Drive lagbe</td><td class="n">✗ alada kinte hoy</td></tr>
+    <tr><td>bKash / Nagad tracking</td><td class="y">✓</td><td class="y">✓</td><td class="n">✗</td></tr>
+    <tr><td>Digital invitation + commission</td><td class="y">✓ Atithi</td><td class="n">✗</td><td class="n">✗</td></tr>
+    <tr><td>Holud–Akd–Reception multi-event</td><td class="y">✓</td><td class="y">✓</td><td class="n">✗ western style</td></tr>
+  </table></div>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <div class="kicker">Proshno</div>
+  <h2>Sadharon proshno</h2>
+  <details><summary>Ami ekhon khata/WhatsApp diye chalai, software ki lagbei?</summary><p>Lagbei na. Kintu mash e 4-5 ta booking par holei enquiry, payment ar delivery r hisab golmal hote thake. Free plan e 5 ta booking diye try kore dekhun — valo na lagle bad.</p></details>
+  <details><summary>Gallery storage ki sotti apnara diben?</summary><p>Ha, plan onujayi 100GB theke 2TB porjonto storage Biyelyra r moddhei thakbe. Alada Drive kena ba link manage kora lagbe na. Fair-use rule thakbe jate keu storage bhore felte na pare.</p></details>
+  <details><summary>Client ki app download korte hobe?</summary><p>Na. Client sudhu ekta link pabe — gallery dekha, photo select, RSVP, sob browser ei hobe.</p></details>
+  <details><summary>Payment kivabe nibo?</summary><p>bKash, Nagad ba bank — invoice link theke client payment korbe, advance-balance dashboard e auto update hobe.</p></details>
+  <details><summary>Invitation commission kivabe pabo?</summary><p>Apnar client Atithi invitation order korle wholesale dam er uporer ongsho apnar. Dashboard ei commission er hisab dekhte paben.</p></details>
+</div></section>
+
+<section id="join"><div class="wrap">
+  <div class="final">
+    <h2>Age free te try korun</h2>
+    <p>Amra ekhon prothom kichu photographer niye suru korchi. Apnar studio r nam ar number din — amra jogajog kore free account khule dibo ar demo dekhiye dibo.</p>
+    <form class="lead" id="leadForm">
+      <input id="fName" placeholder="Apnar / studio r nam" required>
+      <input id="fPhone" placeholder="WhatsApp number" required>
+      <select id="fPlan"><option>Free plan diye suru korte chai</option><option>Starter ৳499</option><option>Studio ৳999</option><option>Pro ৳1,999</option><option>Age demo dekhte chai</option></select>
+      <button class="btn" type="submit">Jogajog korun</button>
+      <p id="leadOut" style="color:#ffeeda"></p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Biyelyra</b> — photographer der jonno booking, gallery ar invitation ek jaygay. <span class="note">(Demo website — nam ar dam final na, launch er age confirm hobe.)</span>
+</div></footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+    document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+    t.classList.add('on');
+    document.getElementById(t.dataset.p).classList.add('on');
+  });
+});
+document.getElementById('leadForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('fName').value.trim();
+  var p=document.getElementById('fPhone').value.trim();
+  var pl=document.getElementById('fPlan').value;
+  var msg='Assalamu alaikum, ami '+n+'. Biyelyra demo dekhte chai. Plan: '+pl+'. Amar WhatsApp: '+p;
+  document.getElementById('leadOut').textContent='Dhonnobad '+n+'! Ei message ta copy kore amader pathiye din: "'+msg+'"';
+});
+</script>
+</body>
+</html>
